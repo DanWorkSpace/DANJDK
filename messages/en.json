@@ -1,0 +1,163 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "templates": "Templates",
+    "services": "Services",
+    "skills": "Skills",
+    "contact": "Contact",
+    "hireMe": "Hire Me"
+  },
+  "hero": {
+    "greeting": "Hey, I'm",
+    "name": "Mehedi Hasan Rabbi",
+    "role": "Full Stack Developer",
+    "description": "I craft beautiful, responsive web experiences with modern technologies. Passionate about clean code and pixel-perfect designs.",
+    "viewWork": "View My Work",
+    "contactMe": "Contact Me"
+  },
+  "about": {
+    "title": "About Me",
+    "description": "I'm a passionate Full Stack Developer with expertise in modern web technologies. I love turning ideas into reality through clean, efficient code and beautiful user interfaces.",
+    "experience": "Years Experience",
+    "projects": "Projects Completed",
+    "clients": "Happy Clients",
+    "techSnapshot": "Tech Snapshot"
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "subtitle": "A collection of my recent work showcasing web development skills",
+    "liveDemo": "Live Demo",
+    "sourceCode": "Source Code"
+  },
+  "templates": {
+    "title": "Premium Templates",
+    "subtitle": "Ready-to-use templates and UI components for your next project",
+    "free": "Free",
+    "premium": "Premium",
+    "comingSoon": "Coming Soon",
+    "preview": "Preview",
+    "getTemplate": "Get Template"
+  },
+  "uiKit": {
+    "title": "UI Kit Components",
+    "subtitle": "Reusable components built with Tailwind CSS",
+    "inputs": "Inputs",
+    "buttons": "Buttons",
+    "badges": "Badges",
+    "primary": "Primary",
+    "secondary": "Secondary",
+    "success": "Success",
+    "warning": "Warning",
+    "danger": "Danger",
+    "new": "New",
+    "popular": "Popular",
+    "sale": "Sale"
+  },
+  "services": {
+    "title": "Services I Offer",
+    "subtitle": "Professional web development services tailored to your needs",
+    "items": {
+      "webDev": {
+        "title": "Web Development",
+        "description": "Custom websites built with modern technologies"
+      },
+      "responsive": {
+        "title": "Responsive Design",
+        "description": "Mobile-first, responsive layouts"
+      },
+      "frontend": {
+        "title": "Frontend Development",
+        "description": "React, Next.js, Vue.js applications"
+      },
+      "backend": {
+        "title": "Backend Development",
+        "description": "Node.js, Express, API development"
+      },
+      "ecommerce": {
+        "title": "E-Commerce Solutions",
+        "description": "Online stores and payment integration"
+      },
+      "cms": {
+        "title": "CMS Integration",
+        "description": "WordPress, Strapi, Sanity setup"
+      },
+      "performance": {
+        "title": "Performance Optimization",
+        "description": "Speed and SEO improvements"
+      },
+      "maintenance": {
+        "title": "Website Maintenance",
+        "description": "Updates, backups, and support"
+      },
+      "uiux": {
+        "title": "UI/UX Design",
+        "description": "Beautiful, user-friendly interfaces"
+      },
+      "api": {
+        "title": "API Integration",
+        "description": "Third-party service connections"
+      },
+      "consulting": {
+        "title": "Technical Consulting",
+        "description": "Architecture and tech advice"
+      }
+    }
+  },
+  "skills": {
+    "title": "Skills & Technologies",
+    "subtitle": "Tools and technologies I work with",
+    "all": "All",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Tools",
+    "database": "Database"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Have a project in mind? Let's work together!",
+    "email": "Email Me",
+    "whatsapp": "WhatsApp",
+    "sendMessage": "Send Message",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Your Email",
+    "messagePlaceholder": "Your Message"
+  },
+  "hireMe": {
+    "title": "Hire Me",
+    "subtitle": "Choose the plan that fits your needs",
+    "basic": {
+      "title": "Basic",
+      "price": "$99",
+      "description": "Perfect for small projects",
+      "features": ["Single page website", "Responsive design", "Basic SEO", "1 revision"]
+    },
+    "standard": {
+      "title": "Standard",
+      "price": "$299",
+      "description": "Great for growing businesses",
+      "features": ["Multi-page website", "Responsive design", "Advanced SEO", "5 revisions", "Contact form"]
+    },
+    "premium": {
+      "title": "Premium",
+      "price": "$599",
+      "description": "Full-featured web solution",
+      "features": ["Custom web application", "Full responsiveness", "Complete SEO", "Unlimited revisions", "Admin dashboard", "Priority support"]
+    },
+    "getStarted": "Get Started",
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "q1": "How long does a project take?",
+      "a1": "Project timelines vary based on complexity. A basic website takes 1-2 weeks, while larger projects may take 4-8 weeks.",
+      "q2": "What technologies do you use?",
+      "a2": "I primarily work with React, Next.js, Node.js, and Tailwind CSS for modern, scalable applications.",
+      "q3": "Do you provide ongoing support?",
+      "a3": "Yes! I offer maintenance packages to keep your website updated, secure, and running smoothly."
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "madeWith": "Made with"
+  }
+}

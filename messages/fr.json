@@ -1,0 +1,163 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "A propos",
+    "projects": "Projets",
+    "templates": "Modeles",
+    "services": "Services",
+    "skills": "Competences",
+    "contact": "Contact",
+    "hireMe": "Me Recruter"
+  },
+  "hero": {
+    "greeting": "Salut, je suis",
+    "name": "Mehedi Hasan Rabbi",
+    "role": "Developpeur Full Stack",
+    "description": "Je cree des experiences web belles et responsives avec des technologies modernes. Passionne par le code propre et les designs pixel-perfect.",
+    "viewWork": "Voir Mes Projets",
+    "contactMe": "Me Contacter"
+  },
+  "about": {
+    "title": "A Propos de Moi",
+    "description": "Je suis un developpeur Full Stack passionne avec une expertise dans les technologies web modernes. J'aime transformer les idees en realite grace a un code propre et efficace et de belles interfaces utilisateur.",
+    "experience": "Annees d'Experience",
+    "projects": "Projets Realises",
+    "clients": "Clients Satisfaits",
+    "techSnapshot": "Apercu Technique"
+  },
+  "projects": {
+    "title": "Projets en Vedette",
+    "subtitle": "Une collection de mes travaux recents mettant en valeur mes competences en developpement web",
+    "liveDemo": "Demo en Direct",
+    "sourceCode": "Code Source"
+  },
+  "templates": {
+    "title": "Modeles Premium",
+    "subtitle": "Modeles et composants UI prets a l'emploi pour votre prochain projet",
+    "free": "Gratuit",
+    "premium": "Premium",
+    "comingSoon": "Bientot Disponible",
+    "preview": "Apercu",
+    "getTemplate": "Obtenir le Modele"
+  },
+  "uiKit": {
+    "title": "Composants UI Kit",
+    "subtitle": "Composants reutilisables construits avec Tailwind CSS",
+    "inputs": "Champs de Saisie",
+    "buttons": "Boutons",
+    "badges": "Badges",
+    "primary": "Principal",
+    "secondary": "Secondaire",
+    "success": "Succes",
+    "warning": "Avertissement",
+    "danger": "Danger",
+    "new": "Nouveau",
+    "popular": "Populaire",
+    "sale": "Promo"
+  },
+  "services": {
+    "title": "Services Proposes",
+    "subtitle": "Services de developpement web professionnels adaptes a vos besoins",
+    "items": {
+      "webDev": {
+        "title": "Developpement Web",
+        "description": "Sites web personnalises avec technologies modernes"
+      },
+      "responsive": {
+        "title": "Design Responsive",
+        "description": "Mises en page mobile-first et responsives"
+      },
+      "frontend": {
+        "title": "Developpement Frontend",
+        "description": "Applications React, Next.js, Vue.js"
+      },
+      "backend": {
+        "title": "Developpement Backend",
+        "description": "Node.js, Express, developpement API"
+      },
+      "ecommerce": {
+        "title": "Solutions E-Commerce",
+        "description": "Boutiques en ligne et integration de paiement"
+      },
+      "cms": {
+        "title": "Integration CMS",
+        "description": "Configuration WordPress, Strapi, Sanity"
+      },
+      "performance": {
+        "title": "Optimisation des Performances",
+        "description": "Ameliorations de vitesse et SEO"
+      },
+      "maintenance": {
+        "title": "Maintenance de Site Web",
+        "description": "Mises a jour, sauvegardes et support"
+      },
+      "uiux": {
+        "title": "Design UI/UX",
+        "description": "Interfaces belles et conviviales"
+      },
+      "api": {
+        "title": "Integration API",
+        "description": "Connexions de services tiers"
+      },
+      "consulting": {
+        "title": "Conseil Technique",
+        "description": "Architecture et conseils technologiques"
+      }
+    }
+  },
+  "skills": {
+    "title": "Competences & Technologies",
+    "subtitle": "Outils et technologies avec lesquels je travaille",
+    "all": "Tout",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Outils",
+    "database": "Base de donnees"
+  },
+  "contact": {
+    "title": "Me Contacter",
+    "subtitle": "Vous avez un projet en tete ? Travaillons ensemble !",
+    "email": "M'envoyer un Email",
+    "whatsapp": "WhatsApp",
+    "sendMessage": "Envoyer le Message",
+    "namePlaceholder": "Votre Nom",
+    "emailPlaceholder": "Votre Email",
+    "messagePlaceholder": "Votre Message"
+  },
+  "hireMe": {
+    "title": "Me Recruter",
+    "subtitle": "Choisissez le forfait qui correspond a vos besoins",
+    "basic": {
+      "title": "Basique",
+      "price": "99€",
+      "description": "Parfait pour les petits projets",
+      "features": ["Site web une page", "Design responsive", "SEO basique", "1 revision"]
+    },
+    "standard": {
+      "title": "Standard",
+      "price": "299€",
+      "description": "Ideal pour les entreprises en croissance",
+      "features": ["Site web multi-pages", "Design responsive", "SEO avance", "5 revisions", "Formulaire de contact"]
+    },
+    "premium": {
+      "title": "Premium",
+      "price": "599€",
+      "description": "Solution web complete",
+      "features": ["Application web personnalisee", "Responsivite complete", "SEO complet", "Revisions illimitees", "Tableau de bord admin", "Support prioritaire"]
+    },
+    "getStarted": "Commencer",
+    "faq": {
+      "title": "Questions Frequemment Posees",
+      "q1": "Combien de temps dure un projet ?",
+      "a1": "Les delais varient selon la complexite. Un site basique prend 1-2 semaines, les projets plus importants peuvent prendre 4-8 semaines.",
+      "q2": "Quelles technologies utilisez-vous ?",
+      "a2": "Je travaille principalement avec React, Next.js, Node.js et Tailwind CSS pour des applications modernes et evolutives.",
+      "q3": "Proposez-vous un support continu ?",
+      "a3": "Oui ! Je propose des forfaits de maintenance pour garder votre site a jour, securise et fonctionnel."
+    }
+  },
+  "footer": {
+    "rights": "Tous droits reserves",
+    "madeWith": "Fait avec"
+  }
+}
