@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import VisualEditsMessenger from "../visual-edits/VisualEditsMessenger";
+// import VisualEditsMessenger from "../visual-edits/VisualEditsMessenger";
 import ErrorReporter from "@/components/ErrorReporter";
 import Script from "next/script";
 import { NextIntlClientProvider } from 'next-intl';
@@ -60,7 +60,7 @@ export default async function RootLayout({
         <NextIntlClientProvider messages={messages}>
           {children}
         </NextIntlClientProvider>
-        <VisualEditsMessenger />
+        {/* <VisualEditsMessenger /> */ }
       </body>
     </html>
   );
